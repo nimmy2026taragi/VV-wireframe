@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Review Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="kyc-approved.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="shipment-details.html">Compare rates</a>
+        <a href="#">Shipments</a>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box flow-box">
+        <p class="eyebrow">Step 3 of 4</p>
+        <h1>Review booking</h1>
+        <p class="auth-sub">Confirm the pickup, delivery, and price details before payment.</p>
+
+        <div class="selected-quote">
+          <div>
+            <p class="eyebrow">Selected provider</p>
+            <h2>DHL Express Worldwide</h2>
+            <p>3–4 business days · Door-to-door</p>
+          </div>
+          <p class="price">₹3,240</p>
+        </div>
+
+        <dl class="summary-list">
+          <div>
+            <dt>Route</dt>
+            <dd>New Delhi, India → London, United Kingdom</dd>
+          </div>
+          <div>
+            <dt>Package</dt>
+            <dd>2 kg · 30 × 20 × 15 cm</dd>
+          </div>
+          <div>
+            <dt>Package type</dt>
+            <dd>Box</dd>
+          </div>
+          <div>
+            <dt>Contents</dt>
+            <dd>Documents</dd>
+          </div>
+          <div>
+            <dt>Declared value</dt>
+            <dd>₹25,000</dd>
+          </div>
+          <div>
+            <dt>Pickup slot</dt>
+            <dd>5 Dec 2026, 09:00–12:00</dd>
+          </div>
+          <div>
+            <dt>Insurance</dt>
+            <dd>Included · ₹250</dd>
+          </div>
+        </dl>
+
+        <h2 class="section-title">Pickup details</h2>
+        <form class="auth-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="pickup-contact">Pickup contact name</label>
+              <input id="pickup-contact" name="pickup-contact" type="text" placeholder="Contact person" required>
+            </div>
+            <div class="field">
+              <label for="pickup-phone">Pickup phone</label>
+              <input id="pickup-phone" name="pickup-phone" type="tel" placeholder="+91 98765 43210" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="pickup-email">Pickup email</label>
+            <input id="pickup-email" name="pickup-email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="pickup-address">Pickup address</label>
+            <textarea id="pickup-address" name="pickup-address" rows="3" placeholder="Street, area, city, state, postal code" required></textarea>
+          </div>
+
+          <h2 class="section-title">Delivery details</h2>
+          <div class="form-grid">
+            <div class="field">
+              <label for="delivery-contact">Recipient name</label>
+              <input id="delivery-contact" name="delivery-contact" type="text" placeholder="Recipient name" required>
+            </div>
+            <div class="field">
+              <label for="delivery-phone">Recipient phone</label>
+              <input id="delivery-phone" name="delivery-phone" type="tel" placeholder="+44 20 7946 0958" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="delivery-address">Delivery address</label>
+            <textarea id="delivery-address" name="delivery-address" rows="3" placeholder="Street, area, city, postal code, country" required></textarea>
+          </div>
+        </form>
+
+        <h2 class="section-title">Price summary</h2>
+        <div class="price-summary">
+          <div class="price-row">
+            <span>Freight</span>
+            <span>₹3,240</span>
+          </div>
+          <div class="price-row">
+            <span>Shipment insurance</span>
+            <span>₹250</span>
+          </div>
+          <div class="price-row">
+            <span>Platform fee</span>
+            <span>₹99</span>
+          </div>
+          <div class="price-row is-total">
+            <span>Total</span>
+            <span>₹3,589</span>
+          </div>
+        </div>
+        <p class="field-help">Duties and taxes at the destination are not included.</p>
+
+        <p class="policy-line">Free cancellation up to 4 hours before pickup. <a href="cancellation-policy.html">Read the cancellation and refund policy</a>.</p>
+
+        <label class="consent">
+          <input type="checkbox" name="terms" required>
+          I agree to the terms and the cancellation and refund policy.
+        </label>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="rate-results.html">Back to rates</a>
+          <a class="btn" href="payment.html">Continue to payment</a>
+        </div>
+
+        <p class="note">Wireframe note: Example selection — DHL Express Worldwide. In the real flow, the chosen provider and price carry over from the results screen.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Commercial Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="dashboard-commercial.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="shipment-details.html">Compare rates</a>
+        <a href="#">Shipments</a>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container dashboard">
+      <div class="page-head">
+        <div>
+          <h1>Welcome back</h1>
+          <p class="lede">Your account overview, commercial profile, and bulk tools.</p>
+        </div>
+        <span class="status-badge is-approved">KYC approved</span>
+      </div>
+
+      <div class="kyc-banner">
+        <div>
+          <h2>Commercial profile active</h2>
+          <p>Your business details are saved. Book one shipment at a time or upload a CSV to book multiple shipments.</p>
+        </div>
+        <a class="btn" href="shipment-details.html">Book a shipment</a>
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel">
+          <h2>Compare rates</h2>
+          <p>Get quotes from multiple couriers and choose the cheapest or fastest option.</p>
+        </section>
+        <section class="panel">
+          <h2>Shipments</h2>
+          <p>No shipments yet. Your bookings will appear here.</p>
+          <a class="btn btn-secondary" href="shipment-details.html">Book a shipment</a>
+        </section>
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Commercial</h2>
+            <span class="status-badge">Saved</span>
+          </div>
+          <p>Your IEC, GSTIN, and LUT details are on file.</p>
+          <a class="btn btn-secondary" href="commercial-details.html">Edit commercial details</a>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Bulk booking</h2>
+            <span class="status-badge is-muted">CSV upload</span>
+          </div>
+          <p>Upload one row per shipment, review the quotes, and book them together.</p>
+          <form class="auth-form">
+            <div class="field">
+              <label for="shipments-csv">Shipment CSV</label>
+              <input id="shipments-csv" name="shipments-csv" type="file" accept=".csv,text/csv">
+              <p class="field-help"><a href="sample-shipments.csv" download>Download the CSV template</a></p>
+            </div>
+          </form>
+          <div class="form-actions">
+            <button class="btn" type="button">Upload and review shipments</button>
+          </div>
+        </section>
+      </div>
+
+      <p class="note">Wireframe note: CSV upload is a placeholder. Confirm template columns, row limits, validation, and how bulk quotes and payment should work.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

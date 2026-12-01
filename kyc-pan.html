@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Basic KYC: PAN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="dashboard.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <span class="nav-locked">Compare rates (locked)</span>
+        <span class="nav-locked">Shipments (locked)</span>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box kyc-box">
+        <p class="eyebrow">Basic KYC</p>
+        <h1>PAN details</h1>
+        <p class="auth-sub">Step 2 of 4. Add your PAN so we can match it with your identity details.</p>
+
+        <ol class="stepper">
+          <li class="is-done"><span>1</span> Identity</li>
+          <li class="is-current"><span>2</span> PAN</li>
+          <li><span>3</span> Signature</li>
+          <li><span>4</span> Review</li>
+        </ol>
+
+        <form class="auth-form">
+          <div class="field">
+            <label for="pan">PAN number</label>
+            <input id="pan" name="pan" type="text" maxlength="10" autocapitalize="characters" placeholder="e.g. ABCDE1234F" autocomplete="off" required>
+          </div>
+          <div class="field">
+            <label for="pan-name">Name on PAN</label>
+            <input id="pan-name" name="pan-name" type="text" placeholder="Name as printed on PAN" required>
+          </div>
+          <div class="field">
+            <label for="pan-image">PAN image</label>
+            <input id="pan-image" name="pan-image" type="file" accept="image/*">
+            <p class="field-help">Upload a clear photo or scan of your PAN card.</p>
+          </div>
+        </form>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="kyc-aadhaar.html">Back</a>
+          <a class="btn" href="kyc-signature.html">Continue</a>
+        </div>
+
+        <p class="note">Wireframe note: Are uploads mandatory, or only when the entered details need supporting evidence? Confirm accepted formats and file size.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

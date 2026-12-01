@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Basic KYC: Signature</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="dashboard.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <span class="nav-locked">Compare rates (locked)</span>
+        <span class="nav-locked">Shipments (locked)</span>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box kyc-box">
+        <p class="eyebrow">Basic KYC</p>
+        <h1>Signature</h1>
+        <p class="auth-sub">Step 3 of 4. Upload a clear image of your signature for verification.</p>
+
+        <ol class="stepper">
+          <li class="is-done"><span>1</span> Identity</li>
+          <li class="is-done"><span>2</span> PAN</li>
+          <li class="is-current"><span>3</span> Signature</li>
+          <li><span>4</span> Review</li>
+        </ol>
+
+        <form class="auth-form">
+          <div class="field">
+            <label for="signature">Signature image</label>
+            <input id="signature" name="signature" type="file" accept="image/*">
+            <p class="field-help">Sign on plain white paper and upload a clear photo or scan.</p>
+          </div>
+        </form>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="kyc-pan.html">Back</a>
+          <a class="btn" href="kyc-review.html">Continue</a>
+        </div>
+
+        <p class="note">Wireframe note: Should the signature be a scanned image, or captured as an e-signature? Confirm accepted formats and file size.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

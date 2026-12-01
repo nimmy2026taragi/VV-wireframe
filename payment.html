@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Payment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="kyc-approved.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="shipment-details.html">Compare rates</a>
+        <a href="#">Shipments</a>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box flow-box">
+        <p class="eyebrow">Step 4 of 4</p>
+        <h1>Payment</h1>
+        <p class="auth-sub">Choose a payment method to complete the booking.</p>
+
+        <div class="selected-quote">
+          <div>
+            <h2>DHL Express Worldwide</h2>
+            <p>New Delhi, India → London, United Kingdom · 2 kg</p>
+          </div>
+          <p class="price">₹3,589</p>
+        </div>
+
+        <fieldset class="field">
+          <legend>Payment method</legend>
+          <div class="payment-methods">
+            <label class="payment-method">
+              <input type="radio" name="payment-method" value="upi" checked>
+              <span>
+                <strong>UPI</strong>
+                <small>Google Pay, PhonePe, Paytm, or any UPI app</small>
+              </span>
+            </label>
+            <label class="payment-method">
+              <input type="radio" name="payment-method" value="card">
+              <span>
+                <strong>Credit / debit card</strong>
+                <small>Visa, Mastercard, and RuPay</small>
+              </span>
+            </label>
+            <label class="payment-method">
+              <input type="radio" name="payment-method" value="netbanking">
+              <span>
+                <strong>Net banking</strong>
+                <small>All major banks</small>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <h2 class="section-title">Amount payable</h2>
+        <div class="price-summary">
+          <div class="price-row">
+            <span>Freight</span>
+            <span>₹3,240</span>
+          </div>
+          <div class="price-row">
+            <span>Shipment insurance</span>
+            <span>₹250</span>
+          </div>
+          <div class="price-row">
+            <span>Platform fee</span>
+            <span>₹99</span>
+          </div>
+          <div class="price-row is-total">
+            <span>Total</span>
+            <span>₹3,589</span>
+          </div>
+        </div>
+        <p class="field-help">Duties and taxes at the destination are not included.</p>
+
+        <p class="policy-line">Free cancellation up to 4 hours before pickup. <a href="cancellation-policy.html">Read the cancellation and refund policy</a>.</p>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="booking-review.html">Back</a>
+          <a class="btn" href="booking-confirmed.html">Pay ₹3,589</a>
+        </div>
+
+        <p class="note">Wireframe note: Demo payment only — no real charge. UPI, card, or net banking fields would appear after selecting a method.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

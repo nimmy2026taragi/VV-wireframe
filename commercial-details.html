@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Commercial Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="kyc-approved.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="shipment-details.html">Compare rates</a>
+        <a href="#">Shipments</a>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box flow-box">
+        <span class="status-badge is-approved">Basic KYC approved</span>
+        <p class="eyebrow">Commercial</p>
+        <h1>Commercial details</h1>
+        <p class="auth-sub">Add your business and export information. These details are used for commercial export bookings.</p>
+
+        <form class="auth-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="business-name">Registered business name</label>
+              <input id="business-name" name="business-name" type="text" placeholder="Business or company name" required>
+            </div>
+            <div class="field">
+              <label for="iec">IEC (Import Export Code)</label>
+              <input id="iec" name="iec" type="text" maxlength="10" placeholder="10-character IEC" required>
+            </div>
+            <div class="field">
+              <label for="gstin">GSTIN</label>
+              <input id="gstin" name="gstin" type="text" maxlength="15" placeholder="15-character GSTIN" required>
+            </div>
+            <div class="field">
+              <label for="lut">LUT reference</label>
+              <input id="lut" name="lut" type="text" placeholder="Letter of Undertaking reference">
+            </div>
+          </div>
+        </form>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="kyc-approved.html">Back to dashboard</a>
+          <a class="btn" href="dashboard-commercial.html">Save commercial details</a>
+        </div>
+
+        <p class="note">Wireframe note: Save continues to the commercial dashboard. IEC, GSTIN, and LUT are mock fields; confirm whether commercial details need separate verification and whether LUT applies per shipment or financial year.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

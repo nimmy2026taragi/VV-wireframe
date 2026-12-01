@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Dashboard (KYC approved)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="kyc-approved.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="shipment-details.html">Compare rates</a>
+        <a href="#">Shipments</a>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container dashboard">
+      <div class="page-head">
+        <div>
+          <h1>Welcome back</h1>
+          <p class="lede">Your account overview and verification status.</p>
+        </div>
+        <span class="status-badge is-approved">KYC approved</span>
+      </div>
+
+      <div class="kyc-banner">
+        <div>
+          <h2>KYC approved</h2>
+          <p>Your identity is verified. You now have full access to rate comparison, booking, and commercial details.</p>
+        </div>
+        <a class="btn" href="shipment-details.html">Compare rates</a>
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel">
+          <h2>Compare rates</h2>
+          <p>Get quotes from multiple couriers and choose the cheapest or fastest option.</p>
+        </section>
+        <section class="panel">
+          <h2>Shipments</h2>
+          <p>No shipments yet. Your bookings will appear here.</p>
+          <a class="btn btn-secondary" href="shipment-details.html">Book a shipment</a>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Commercial</h2>
+          <span class="status-badge is-muted">Not started</span>
+        </div>
+        <p>Add your registered business name, IEC, GSTIN, and LUT to manage commercial export shipments.</p>
+        <a class="btn" href="commercial-details.html">Start commercial details</a>
+      </section>
+
+      <p class="note">Wireframe note: Approved state. Commercial details are separate from basic KYC. Start a booking from Compare rates or Book a shipment.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

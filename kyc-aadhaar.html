@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Basic KYC: Identity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="dashboard.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <span class="nav-locked">Compare rates (locked)</span>
+        <span class="nav-locked">Shipments (locked)</span>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box kyc-box">
+        <p class="eyebrow">Basic KYC</p>
+        <h1>Identity details</h1>
+        <p class="auth-sub">Step 1 of 4. Enter your Aadhaar details exactly as they appear on the document.</p>
+
+        <ol class="stepper">
+          <li class="is-current"><span>1</span> Identity</li>
+          <li><span>2</span> PAN</li>
+          <li><span>3</span> Signature</li>
+          <li><span>4</span> Review</li>
+        </ol>
+
+        <form class="auth-form">
+          <div class="field">
+            <label for="full-name">Full name (as on Aadhaar)</label>
+            <input id="full-name" name="full-name" type="text" placeholder="Your full name" required>
+          </div>
+          <div class="field">
+            <label for="dob">Date of birth</label>
+            <input id="dob" name="dob" type="date" required>
+          </div>
+          <div class="field">
+            <label for="aadhaar">Aadhaar number</label>
+            <input id="aadhaar" name="aadhaar" type="text" inputmode="numeric" maxlength="12" placeholder="12-digit Aadhaar number" autocomplete="off" required>
+          </div>
+          <div class="field">
+            <label for="aadhaar-image">Aadhaar image</label>
+            <input id="aadhaar-image" name="aadhaar-image" type="file" accept="image/*">
+            <p class="field-help">Upload a clear photo or scan of your Aadhaar.</p>
+          </div>
+        </form>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="dashboard.html">Back to dashboard</a>
+          <a class="btn" href="kyc-pan.html">Continue</a>
+        </div>
+
+        <p class="note">Wireframe note: Is Aadhaar OTP or e-KYC verification required, or will staff review the entered details? Do we need both front and back images? Confirm consent and data-retention requirements.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

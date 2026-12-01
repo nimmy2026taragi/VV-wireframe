@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Booking Confirmed</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="kyc-approved.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="shipment-details.html">Compare rates</a>
+        <a href="#">Shipments</a>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box flow-box">
+        <span class="status-badge is-approved">Booked</span>
+        <h1>Your package has been booked</h1>
+        <p class="auth-sub">DHL Express Worldwide will collect your shipment on 5 Dec 2026, 09:00–12:00. Estimated delivery is 3–4 business days.</p>
+
+        <div class="selected-quote">
+          <div>
+            <p class="eyebrow">DHL Express Worldwide</p>
+            <h2>New Delhi, India → London, United Kingdom</h2>
+            <p>2 kg · Pickup 5 Dec 2026, 09:00–12:00 · ETA 3–4 business days</p>
+          </div>
+          <p class="price">₹3,589</p>
+        </div>
+
+        <dl class="summary-list">
+          <div>
+            <dt>Booking ID</dt>
+            <dd>VV-2026-001234</dd>
+          </div>
+          <div>
+            <dt>Transaction reference</dt>
+            <dd>TXN-2026-00045821</dd>
+          </div>
+          <div>
+            <dt>Shipping bill</dt>
+            <dd>SB-2026-000987 · <a href="#">Download</a></dd>
+          </div>
+          <div>
+            <dt>AWB / tracking number</dt>
+            <dd>1234 5678 9012</dd>
+          </div>
+          <div>
+            <dt>Insurance certificate</dt>
+            <dd>INS-2026-000456 · <a href="#">Download</a></dd>
+          </div>
+          <div>
+            <dt>Amount paid</dt>
+            <dd>₹3,589</dd>
+          </div>
+        </dl>
+
+        <h2 class="section-title">Shipment status</h2>
+        <ol class="stepper">
+          <li class="is-current"><span>1</span> Booked</li>
+          <li><span>2</span> Pickup scheduled</li>
+          <li><span>3</span> In transit</li>
+          <li><span>4</span> Delivered</li>
+        </ol>
+
+        <p class="policy-line">Confirmation sent via email, SMS, and WhatsApp to [email] and [phone].</p>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="kyc-approved.html">Back to dashboard</a>
+          <a class="btn" href="#">Track shipment</a>
+        </div>
+
+        <p class="note">Wireframe note: Mock references and documents. Duties and taxes at the destination are not included. Shipping bill availability depends on customs processing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

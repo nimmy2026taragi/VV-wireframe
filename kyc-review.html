@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Basic KYC: Review</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="dashboard.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <span class="nav-locked">Compare rates (locked)</span>
+        <span class="nav-locked">Shipments (locked)</span>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box kyc-box">
+        <p class="eyebrow">Basic KYC</p>
+        <h1>Review and submit</h1>
+        <p class="auth-sub">Step 4 of 4. Check your details before sending them for verification.</p>
+
+        <ol class="stepper">
+          <li class="is-done"><span>1</span> Identity</li>
+          <li class="is-done"><span>2</span> PAN</li>
+          <li class="is-done"><span>3</span> Signature</li>
+          <li class="is-current"><span>4</span> Review</li>
+        </ol>
+
+        <dl class="summary-list">
+          <div>
+            <dt>Full name</dt>
+            <dd>[Full name]</dd>
+          </div>
+          <div>
+            <dt>Date of birth</dt>
+            <dd>[DD/MM/YYYY]</dd>
+          </div>
+          <div>
+            <dt>Aadhaar number</dt>
+            <dd>XXXX XXXX 1234</dd>
+          </div>
+          <div>
+            <dt>PAN number</dt>
+            <dd>[PAN number]</dd>
+          </div>
+          <div>
+            <dt>Name on PAN</dt>
+            <dd>[Name on PAN]</dd>
+          </div>
+          <div>
+            <dt>Aadhaar image</dt>
+            <dd>[Uploaded]</dd>
+          </div>
+          <div>
+            <dt>PAN image</dt>
+            <dd>[Uploaded]</dd>
+          </div>
+          <div>
+            <dt>Signature</dt>
+            <dd>[Uploaded]</dd>
+          </div>
+        </dl>
+
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          I confirm these details are correct and consent to verification.
+        </label>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="kyc-signature.html">Back</a>
+          <a class="btn" href="kyc-pending.html">Submit for review</a>
+        </div>
+
+        <p class="note">Wireframe note: Values and images would carry over from steps 1–3. After submission, staff verify the details. Approval updates the dashboard badge and unlocks access.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

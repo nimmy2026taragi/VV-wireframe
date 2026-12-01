@@ -1,0 +1,4 @@
+origin_country,origin_city,origin_postal,destination_country,destination_city,destination_postal,package_type,weight_kg,length_cm,width_cm,height_cm,contents,declared_value_inr,pickup_date,pickup_slot,insurance
+India,New Delhi,110001,United Kingdom,London,SW1A 1AA,Box,2,30,20,15,Documents,25000,2026-12-05,09:00-12:00,yes
+India,Mumbai,400001,United States,New York,10001,Flyer,0.5,25,18,2,Documents,10000,2026-12-06,12:00-15:00,no
+India,Bengaluru,560001,Germany,Berlin,10115,Irregular shape,4,40,30,25,Samples,50000,2026-12-07,15:00-18:00,yes

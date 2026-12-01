@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — New Shipment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="kyc-approved.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="shipment-details.html">Compare rates</a>
+        <a href="#">Shipments</a>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box flow-box">
+        <p class="eyebrow">New shipment</p>
+        <h1>Package and route details</h1>
+        <p class="auth-sub">Tell us where the shipment is going and when we should collect it.</p>
+
+        <form class="auth-form">
+          <h2 class="section-title">Route</h2>
+          <div class="form-grid">
+            <div class="field">
+              <label for="origin-country">Origin country</label>
+              <input id="origin-country" name="origin-country" type="text" placeholder="India" required>
+            </div>
+            <div class="field">
+              <label for="origin-city">Origin city</label>
+              <input id="origin-city" name="origin-city" type="text" placeholder="New Delhi" required>
+            </div>
+            <div class="field">
+              <label for="origin-postal">Pickup postal code</label>
+              <input id="origin-postal" name="origin-postal" type="text" placeholder="110001" required>
+            </div>
+            <div class="field">
+              <label for="destination-country">Destination country</label>
+              <input id="destination-country" name="destination-country" type="text" placeholder="United Kingdom" required>
+            </div>
+            <div class="field">
+              <label for="destination-city">Destination city</label>
+              <input id="destination-city" name="destination-city" type="text" placeholder="London" required>
+            </div>
+            <div class="field">
+              <label for="destination-postal">Delivery postal code</label>
+              <input id="destination-postal" name="destination-postal" type="text" placeholder="SW1A 1AA" required>
+            </div>
+          </div>
+
+          <h2 class="section-title">Package</h2>
+          <fieldset class="field">
+            <legend>Package type</legend>
+            <div class="radio-row">
+              <label><input type="radio" name="package-type" value="box" checked> Box</label>
+              <label><input type="radio" name="package-type" value="flyer"> Flyer</label>
+              <label><input type="radio" name="package-type" value="irregular"> Irregular shape</label>
+            </div>
+          </fieldset>
+          <div class="form-grid">
+            <div class="field">
+              <label for="weight">Weight (kg)</label>
+              <input id="weight" name="weight" type="number" min="0.1" step="0.1" placeholder="2" required>
+            </div>
+            <div class="field">
+              <label for="dimensions">Dimensions (cm, optional)</label>
+              <input id="dimensions" name="dimensions" type="text" placeholder="30 × 20 × 15">
+            </div>
+            <div class="field">
+              <label for="declared-value">Declared value (INR)</label>
+              <input id="declared-value" name="declared-value" type="number" min="0" step="100" placeholder="25000" required>
+            </div>
+            <div class="field">
+              <label for="contents">Package contents</label>
+              <input id="contents" name="contents" type="text" placeholder="Documents, gifts, or samples" required>
+            </div>
+          </div>
+
+          <h2 class="section-title">Pickup</h2>
+          <div class="form-grid">
+            <div class="field">
+              <label for="pickup-date">Pickup date</label>
+              <input id="pickup-date" name="pickup-date" type="date" required>
+            </div>
+            <div class="field">
+              <label for="pickup-slot">Pickup slot</label>
+              <select id="pickup-slot" name="pickup-slot" required>
+                <option value="">Select a slot</option>
+                <option>09:00–12:00</option>
+                <option>12:00–15:00</option>
+                <option>15:00–18:00</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" name="insurance" checked>
+            Add shipment insurance (1% of declared value, mock).
+          </label>
+        </form>
+
+        <div class="form-actions">
+          <a class="btn btn-secondary" href="kyc-approved.html">Back to dashboard</a>
+          <a class="btn" href="rate-results.html">Compare rates</a>
+        </div>
+
+        <p class="note">Wireframe note: Cross-border mock flow. Duties and destination taxes are excluded. Insurance premium is 1% of declared value in this demo.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

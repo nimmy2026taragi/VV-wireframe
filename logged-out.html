@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="refresh" content="5;url=index.html">
+  <title>Videsh Vahak — Logged out (Wireframe)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#carriers">Carriers</a>
+        <a href="login.html">Log in</a>
+        <a href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="auth-box">
+        <h1>You're logged out</h1>
+        <p class="auth-sub">Your session has ended. Returning to the homepage in <span id="countdown">5</span> seconds.</p>
+        <a class="btn btn-block" href="index.html">Back to homepage</a>
+        <p class="auth-switch">Need to compare rates? <a href="login.html">Log in</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+  <script>
+    let seconds = 5;
+    const countdown = document.getElementById("countdown");
+
+    const timer = setInterval(() => {
+      seconds -= 1;
+
+      if (seconds <= 0) {
+        clearInterval(timer);
+        window.location.replace("index.html");
+      } else {
+        countdown.textContent = seconds;
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>

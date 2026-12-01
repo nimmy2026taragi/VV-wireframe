@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videsh Vahak — Dashboard (KYC required)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="dashboard.html" class="logo">Videsh Vahak</a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <span class="nav-locked">Compare rates (locked)</span>
+        <span class="nav-locked">Shipments (locked)</span>
+        <a href="logged-out.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container dashboard">
+      <div class="page-head">
+        <div>
+          <h1>Welcome back</h1>
+          <p class="lede">Your account overview and verification status.</p>
+        </div>
+        <span class="status-badge">KYC required</span>
+      </div>
+
+      <div class="kyc-banner">
+        <div>
+          <h2>Complete Basic KYC</h2>
+          <p>Add your Aadhaar and PAN details and upload your signature so our team can verify your identity. This takes about 5 minutes and unlocks rate comparison, booking, and commercial details.</p>
+        </div>
+        <a class="btn" href="kyc-aadhaar.html">Start KYC</a>
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel is-locked">
+          <h2>Compare rates</h2>
+          <p>Get quotes from multiple couriers and choose the cheapest or fastest option.</p>
+          <p class="locked-label">Locked until KYC is approved</p>
+        </section>
+        <section class="panel is-locked">
+          <h2>Shipments</h2>
+          <p>Track active bookings and past shipments in one place.</p>
+          <p class="locked-label">Locked until KYC is approved</p>
+        </section>
+      </div>
+
+      <section class="panel is-locked">
+        <h2>Commercial</h2>
+        <p>Add IEC, GST, and LUT details to manage commercial export shipments.</p>
+        <p class="locked-label">Locked until KYC is approved</p>
+      </section>
+
+      <p class="note">Wireframe note: First-login state. Preview other states: <a href="kyc-pending.html">under review</a> · <a href="kyc-approved.html">approved</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Videsh Vahak — demo wireframe. <a href="#">About</a> · <a href="#">Support</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
